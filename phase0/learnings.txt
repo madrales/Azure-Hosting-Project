@@ -1,0 +1,18 @@
+Phase 0: Preparation
+--------------------
+
+1. Navigating the Azure Cloud Console
+  - similar to other CSP's I have experience with but the naming conventions will be a bit confusing at first.
+2. Budgets within Azure
+  - you can set budgets and subsequent alerts. this will be imperative to prevent going over the student budget for this project
+3. PowerShell commands
+  - much more familiar with Linux, but most commands map directly. used the MSI Powershell commands to install the Azure CLI
+
+Wins:
+- Azure account created
+- git structure setup really quick
+- first look at Azure 
+
+Struggles:
+- Budgets in Azure seem to be slow to update. Had to create a new budget after I missed 2 conditions because the budget I created would not reflect any changes
+- had to lookup commands for Powershell
