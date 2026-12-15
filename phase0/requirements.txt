@@ -1,0 +1,7 @@
+Phase 0: Preparation (about 2 to 3 hours)
+• Create an Azure account or student subscription and review any free credit.
+• Install Azure CLI, Azure PowerShell, Bicep tooling, Git, ShellCheck, and Visual Studio Code. Confirm that Bash works in Azure Cloud Shell, WSL 2, or Git Bash.
+• Create a Git repository and a folder structure for the code.
+• Create the budget and alert (FR-14).
+• Read the Azure Cloud Adoption Framework overview of landing zones and naming.
+Deliverable: repository created, budget screenshot.
